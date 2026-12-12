@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4 - Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <p>Enter your personal and academic details to register.</p>
+
+    <form action="#" method="get">
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <p>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </p>
+
+            <p>Gender:</p>
+            <label>
+                <input type="radio" name="gender" value="female" required>
+                Female
+            </label>
+            <label>
+                <input type="radio" name="gender" value="male">
+                Male
+            </label>
+            <label>
+                <input type="radio" name="gender" value="other">
+                Other
+            </label>
+
+            <p>
+                <label for="date-of-birth">Date of Birth:</label>
+                <input type="date" id="date-of-birth" name="date_of_birth" required>
+            </p>
+
+            <p>
+                <label for="address">Address:</label><br>
+                <textarea id="address" name="address" rows="4" cols="40" required></textarea>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Details</legend>
+
+            <p>
+                <label for="course">Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select a course --</option>
+                    <option value="computer-science">Computer Science</option>
+                    <option value="information-technology">Information Technology</option>
+                    <option value="business-administration">Business Administration</option>
+                    <option value="arts">Arts</option>
+                </select>
+            </p>
+
+            <p>Areas of Interest (select all that apply):</p>
+            <label>
+                <input type="checkbox" name="interests" value="web-development">
+                Web Development
+            </label>
+            <label>
+                <input type="checkbox" name="interests" value="data-science">
+                Data Science
+            </label>
+            <label>
+                <input type="checkbox" name="interests" value="design">
+                Design
+            </label>
+        </fieldset>
+
+        <p>
+            <label>
+                <input type="checkbox" name="confirm-details" value="yes" required>
+                I confirm that the information provided is correct.
+            </label>
+        </p>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
